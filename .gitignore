@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.env
+.DS_Store
+servicify-23c97-firebase-adminsdk-nmzfw-c9b5b136bd.json
